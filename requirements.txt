@@ -1,0 +1,9 @@
+streamlit
+duckdb
+pandas
+numpy
+pyarrow
+plotly
+lightgbm
+prophet
+joblib
