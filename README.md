@@ -24,8 +24,12 @@ CargoFlow DXB delivers a resilient, end-to-end operational analytics workflow:
 * **Interactive App & Visualization:** Streamlit, Plotly
 * **Version Control:** VS Code, Git / GitHub
 
+---
 ## **Recommendation**
 * **Deploy Tiered Cut-Off Interventions:** Use LightGBM risk scores in `2_Flight_Risk_Radar.py` to route high-risk AWBs above the alert threshold to fast-track build lanes before cutoff deadlines.
 * **Rebalance Shift Staffing Around Peak Waves:** Apply the prescriptive staffing schedule from `3_Resource_Planner.py` ahead of high-tonnage windows to capture the `45.1%` (`AED 18,756`) overtime reduction.
 * **Enforce Automated VGM & Timestamp Gateways:** Use `4_Data_Quality_Audit.py` checks to catch `>5%` VGM weight variances for billing recovery and resolve clock-skew or missing milestone scans upstream.
 * **Maintain Schema & Test Guardrails:** Keep defensive column lookups and feature-alignment helpers intact, and add `pytest` unit tests for data quality invariants and model inference before production promotion.
+
+---
+## **Develped by Aklilu Abera | Data Analyst**
